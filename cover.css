@@ -3,12 +3,13 @@
 .calculator {
   width: 350px;
   height: auto;
-  background-color: #ffffff;
+  background-color: #15191C;
   padding: 30px;
   margin: 20px;
   border-radius: 16px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   transform: translate(130%, 8%);
+   
 }
 #display {
   width: 95%;
@@ -43,9 +44,9 @@
 
 .equal {
   grid-column: span 2;
-  background-color: #4f7cff;
+  background-color: #015DB2;
   color: #fff;
-  border: #3b63e6;
+  border: #015DB2;
   border-radius: 12px;
 }
 
